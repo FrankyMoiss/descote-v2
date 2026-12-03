@@ -577,6 +577,55 @@ h2.sec{font-size:clamp(24px,2.5vw,34px);font-weight:400;line-height:1.12;letter-
 }
 
 
+html[data-mode] body.is-inner,html body.is-inner{background:#fff}
+body.is-inner .bg,body.is-inner .header-sky{display:none}
+body.is-inner .site-header{background:#fff;border-bottom:1px solid var(--line)}
+@media (min-width:981px){
+  html:not([data-mode="nuit"]) body.is-inner .site-header .brand,html:not([data-mode="nuit"]) body.is-inner .site-header .menu-btn,
+  html:not([data-mode="nuit"]) body.is-inner .site-header .mode{background:transparent}
+  body.is-inner .panel .inner,body.is-inner .ph .inner,body.is-inner .ph-crumbs .inner{padding-left:calc(var(--col) / 2);padding-right:calc(var(--col) / 2)}
+}
+body.is-inner .panel.ip,body.is-inner .panel{margin:0}
+body.is-inner .panel > .wrap,body.is-inner .siblings + .panel.ip > .wrap{background:transparent;width:auto;max-width:1440px;border-radius:0;box-shadow:none}
+html body.is-inner .panel.soft{background:#f3f3f2}
+body.is-inner .panel .grid-lines{left:calc(100% / 14);right:calc(100% / 14);border-radius:0;
+  background-image:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px calc(100% / 6));box-shadow:inset -1px 0 0 var(--line)}
+body.is-inner .panel.ip > .wrap > .inner{padding-top:72px;padding-bottom:80px}
+body.is-inner .panel.final > .wrap > .inner{padding-top:56px;padding-bottom:64px}
+@media (max-width:980px){
+  body.is-inner .panel .grid-lines{display:none}
+  body.is-inner .panel.ip > .wrap > .inner{padding-top:44px;padding-bottom:52px}
+}
+
+.page-head.ph{position:relative;display:flex;align-items:flex-end;min-height:clamp(240px,29vw,420px);padding:0;overflow:hidden;background:#2a2a2a;color:#fff}
+.ph .ph-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;max-width:none}
+.ph .ph-scrim{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.62) 0%,rgba(10,10,10,.28) 48%,rgba(10,10,10,0) 75%),
+  linear-gradient(0deg,rgba(10,10,10,.35),rgba(10,10,10,0) 55%)}
+.ph .wrap{position:relative;z-index:1;width:100%}
+.ph .inner{padding-top:40px;padding-bottom:clamp(30px,3.6vw,52px)}
+html body .page-head.ph h1{color:#fff;font-size:clamp(34px,4.4vw,62px);font-weight:400;line-height:1.05;letter-spacing:-.02em;max-width:18ch;text-wrap:balance;
+  display:flex;align-items:flex-start;gap:.32em;text-shadow:0 1px 18px rgba(0,0,0,.25)}
+html body .page-head.ph h1::before{content:"";flex:0 0 auto;width:0;height:0;margin-top:.3em;border-style:solid;border-width:.2em 0 .2em .3em;border-color:transparent transparent transparent var(--red)}
+.ph-crumbs{background:#fff;border-bottom:1px solid var(--line)}
+.ph-crumbs .inner{padding-top:16px;padding-bottom:15px}
+.ph-crumbs .crumbs{font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ph-crumbs .crumbs a:hover{color:var(--ink)}
+.ph-crumbs .crumbs span{margin:0 9px;color:var(--red)}
+@media (max-width:980px){.ph .inner,.ph-crumbs .inner{padding-left:24px;padding-right:24px}}
+
+html[data-mode="nuit"] body.is-inner{background:#454544}
+html[data-mode="nuit"] body.is-inner .site-header{background:#454544;border-bottom-color:var(--line-dark)}
+html[data-mode="nuit"] body.is-inner .panel.soft{background:#504f4e}
+html[data-mode="nuit"] body.is-inner .ph-crumbs{background:#454544;border-bottom-color:var(--line-dark)}
+html[data-mode="nuit"] body.is-inner .ph-crumbs .crumbs{color:rgba(255,255,255,.7)}
+
+.reassure{display:none}
+.foot-nav ul{list-style:none;display:grid;grid-template-columns:repeat(2,auto);gap:12px 48px}
+.foot-nav a{font-size:18px;color:rgba(255,255,255,.82);transition:color .2s}
+.foot-nav a:hover{color:#fff}
+@media (max-width:700px){.foot-nav{order:3;width:100%}}
+
+
 .page-head .inner.has-fig{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px calc(var(--col) / 2);align-items:end}
 .head-eyebrow{font-size:16px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:var(--red);margin-bottom:14px}
 html[data-mode="jour"] .head-eyebrow{color:var(--red)}  
@@ -1119,7 +1168,7 @@ table.range tr:nth-child(even) td.pic svg{--pic-bg:#f1f0ee}
 .callout-icons svg{width:auto;height:30px;stroke-width:1.5;--pic-bg:#f1f0ee}
 </style>
 </head>
-<body>
+<body class="is-inner">
 <a class="skip" href="#top">Skip to content</a>
 <div class="bg" aria-hidden="true">
   <picture class="sky nuit">
@@ -1189,30 +1238,23 @@ table.range tr:nth-child(even) td.pic svg{--pic-bg:#f1f0ee}
 </header>
 
 <main id="top">
-  <section class="dark-band page-head">
+  <section class="page-head ph">
+    <img class="ph-img" src="assets/ph2-chemicals.jpg" alt="" loading="eager" fetchpriority="high">
+    <div class="ph-scrim" aria-hidden="true"></div>
     <div class="wrap">
-      <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-        <div class="head-copy">
-          <p class="crumbs"><a href="index.html">Home</a><span>▸</span><a href="solutions.html">Solutions</a><span>▸</span>Process / Piping</p>
-          <h1>Process / Piping valves</h1>
-          <p class="intro">Manual, on-off and control globe valves for the most hazardous process fluids.</p>
-        </div>
-        
+        <h1>Process / Piping valves</h1>
       </div>
     </div>
   </section>
-  <nav class="siblings" aria-label="Solutions">
-    <div class="wrap">
-      <ul><li><a class="lbl" href="solutions.html">Solutions</a></li><li><a href="solution-process-piping.html" aria-current="page">Process / Piping</a></li><li><a href="solution-instrumentation.html">Instrumentation</a></li><li><a href="solution-storage.html">Storage</a></li><li><a href="solution-transport.html">Transport</a></li><li><a href="solution-fluid-transfer.html">Fluid transfer / Jet &amp; Ejectors</a></li><li class="sep"><a href="solution-tailor-made.html">Tailor-made</a></li></ul>
-    </div>
+  <nav class="ph-crumbs" aria-label="Breadcrumb">
+    <div class="wrap"><div class="inner"><p class="crumbs"><a href="index.html">Home</a><span>▸</span><a href="solutions.html">Solutions</a><span>▸</span>Process / Piping</p></div></div>
   </nav>
-  <section class="panel section ip first has-visual">
+  <section class="panel section ip first">
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<img class="page-visual" src="assets/pp-banner.jpg" alt="Process lines with red-handwheel valves, in black and white" loading="eager" fetchpriority="high">
-<div class="blk blk-text media-row"><div class="media"><figure class="fig photo"><img src="assets/pe-instrumentation.jpg" alt="descote technician adjusting a large actuated valve in the workshop" loading="lazy" width="900" height="522"></figure></div><div class="copy"><h2 class="blk-title bicolor"><span class="t1">Valve solutions</span> <span class="t2">for hazardous fluids</span></h2><p class="lead lead-1">The chemical and agrochemical processes based on chlorine, A-HF, phosgene… call for the highest level of tightness and safety.</p><p class="lead detail">descote offers its valves for these process applications: bellows sealed globe valves Model 2100B (bellows protected from the flow) and Model 2500 (bellows in the flow), available in manual, actuated or control versions, as well as lift check valves Model 8000.</p><p class="lead detail">These valves are specifically designed for this field of application, with enhanced quality controls to ensure safety and reliability.</p></div></div><div class="blk blk-families"><div class="carousel" data-carousel><div class="car-head"><div class="car-copy"><h2 class="blk-title">Our solutions</h2><p class="lead">2100B &amp; 2500 bellows sealed globe valves, 1500 gland packed globe valves, lift check valves, BIMATIC actuators, 2100HF series for HF alkylation, 4025 series for nuclear applications, high pressure / high temperature valves.</p></div><div class="car-ctrl"><button type="button" class="prev" aria-label="Previous" aria-controls="our-solutions-0">←</button><button type="button" class="next" aria-label="Next" aria-controls="our-solutions-0">→</button></div></div><div class="track" id="our-solutions-0" role="region" tabindex="0" aria-label="Our solutions"><article class="fam"><figure class="card-fig cut"><img src="assets/pr-pp-2100b.jpg" alt="descote Model 2100B bellows sealed globe valve, cutaway view" loading="lazy" width="411" height="760"></figure><div class="fam-body"><h3>Model 2100B</h3><p>Bellows protected from the flow, for liquefied gases, flashing and thermal shock. Standard range 1/2" to 16", −101 °C to +400 °C, up to Class 1500 (manual) or Class 600 (actuated).</p><ul class="variants"><li>Manual 2100B</li><li>On-off 2100BAT</li><li>Control 2100BAC</li><li>Angle valve</li><li>3-way valve</li></ul></div></article><article class="fam"><figure class="card-fig cut"><img src="assets/pr-pp-2500.jpg" alt="descote Model 2500 bellows sealed globe valve, cutaway view" loading="lazy" width="477" height="760"></figure><div class="fam-body"><h3>Model 2500</h3><p>Bellows in the flow, for fluids that polymerise or crystallise. Same standard range as the 2100B.</p><ul class="variants"><li>Manual 2500</li><li>On-off 2500AT</li><li>Control 2500AC</li><li>Angle valve</li><li>3-way valve</li></ul></div></article><article class="fam"><figure class="card-fig cut"><img src="assets/pr-pp-8000.jpg" alt="descote Model 8000 lift check valve, cutaway view" loading="lazy" width="862" height="760"></figure><div class="fam-body"><h3>Model 8000</h3><p>Lift check valve: spring-loaded, against reverse flow.</p></div></article><article class="fam"><figure class="card-fig cut"><img src="assets/pr-pp-actuated.jpg" alt="descote actuated valves: on-off 2100BAT and control 2100BAC" loading="lazy" width="787" height="760"></figure><div class="fam-body"><h3>Actuated on-off and control valve</h3><p>Models 2100B and 2500 with descote actuators, for on-off or control service.</p><ul class="variants"><li>On-off 2100BAT</li><li>Control 2100BAC</li><li>On-off 2500AT</li><li>Control 2500AC</li></ul></div></article><article class="fam"><figure class="card-fig cut"><img src="assets/pr-pp-angle.jpg" alt="descote bellows sealed angle valve" loading="lazy" width="368" height="760"></figure><div class="fam-body"><h3>Angle valve</h3><p>Inlet from below, outlet at 90°: one valve replaces an elbow and a straight valve.</p><ul class="variants"><li>2100BE</li><li>2500E</li></ul></div></article><article class="fam"><figure class="card-fig cut"><img src="assets/pr-pp-3way.jpg" alt="descote 3-way valve" loading="lazy" width="238" height="760"></figure><div class="fam-body"><h3>3-way valve</h3><p>Change-over valves, for example to isolate twin safety relief valves on liquefied gas storage.</p><ul class="variants"><li>Bellows 3100B</li><li>Control 3100AC</li></ul></div></article></div></div></div><aside class="hook" aria-label="Tailor-made and quality"><span class="mark" aria-hidden="true"></span><p>Materials are chosen for your fluid and pressure class, then traced from raw material to final test.</p></aside>
+<div class="blk blk-text media-row"><div class="media"><figure class="fig photo"><img src="assets/pe-instrumentation.jpg" alt="descote technician adjusting a large actuated valve in the workshop" loading="lazy" width="900" height="522"></figure></div><div class="copy"><h2 class="blk-title bicolor"><span class="t1">Valve solutions</span> <span class="t2">for hazardous fluids</span></h2><p class="lead lead-1">The chemical and agrochemical processes based on chlorine, A-HF, phosgene… call for the highest level of tightness and safety.</p><p class="lead detail">descote offers its valves for these process applications: bellows sealed globe valves Model 2100B (bellows protected from the flow) and Model 2500 (bellows in the flow), available in manual, actuated or control versions, as well as lift check valves Model 8000.</p><p class="lead detail">These valves are specifically designed for this field of application, with enhanced quality controls to ensure safety and reliability.</p></div></div><div class="blk blk-families"><div class="carousel" data-carousel><div class="car-head"><div class="car-copy"><h2 class="blk-title">Our solutions</h2><p class="lead">2100B &amp; 2500 bellows sealed globe valves, 1500 gland packed globe valves, lift check valves, BIMATIC actuators, 2100HF series for HF alkylation, 4025 series for nuclear applications, high pressure / high temperature valves.</p></div><div class="car-ctrl"><button type="button" class="prev" aria-label="Previous" aria-controls="our-solutions-0">←</button><button type="button" class="next" aria-label="Next" aria-controls="our-solutions-0">→</button></div></div><div class="track" id="our-solutions-0" role="region" tabindex="0" aria-label="Our solutions"><article class="fam"><figure class="card-fig cut"><img src="assets/pr-pp-2100b.jpg" alt="descote Model 2100B bellows sealed globe valve, cutaway view" loading="lazy" width="411" height="760"></figure><div class="fam-body"><h3>Model 2100B</h3><p>Bellows protected from the flow, for liquefied gases, flashing and thermal shock. Standard range 1/2" to 16", −101 °C to +400 °C, up to Class 1500 (manual) or Class 600 (actuated).</p><ul class="variants"><li>Manual 2100B</li><li>On-off 2100BAT</li><li>Control 2100BAC</li><li>Angle valve</li><li>3-way valve</li></ul></div></article><article class="fam"><figure class="card-fig cut"><img src="assets/pr-pp-2500.jpg" alt="descote Model 2500 bellows sealed globe valve, cutaway view" loading="lazy" width="477" height="760"></figure><div class="fam-body"><h3>Model 2500</h3><p>Bellows in the flow, for fluids that polymerise or crystallise. Same standard range as the 2100B.</p><ul class="variants"><li>Manual 2500</li><li>On-off 2500AT</li><li>Control 2500AC</li><li>Angle valve</li><li>3-way valve</li></ul></div></article><article class="fam"><figure class="card-fig cut"><img src="assets/pr-pp-8000.jpg" alt="descote Model 8000 lift check valve, cutaway view" loading="lazy" width="862" height="760"></figure><div class="fam-body"><h3>Model 8000</h3><p>Lift check valve: spring-loaded, against reverse flow.</p></div></article><article class="fam"><figure class="card-fig cut"><img src="assets/pr-pp-actuated.jpg" alt="descote actuated valves: on-off 2100BAT and control 2100BAC" loading="lazy" width="787" height="760"></figure><div class="fam-body"><h3>Actuated on-off and control valve</h3><p>Models 2100B and 2500 with descote actuators, for on-off or control service.</p><ul class="variants"><li>On-off 2100BAT</li><li>Control 2100BAC</li><li>On-off 2500AT</li><li>Control 2500AC</li></ul></div></article><article class="fam"><figure class="card-fig cut"><img src="assets/pr-pp-angle.jpg" alt="descote bellows sealed angle valve" loading="lazy" width="368" height="760"></figure><div class="fam-body"><h3>Angle valve</h3><p>Inlet from below, outlet at 90°: one valve replaces an elbow and a straight valve.</p><ul class="variants"><li>2100BE</li><li>2500E</li></ul></div></article><article class="fam"><figure class="card-fig cut"><img src="assets/pr-pp-3way.jpg" alt="descote 3-way valve" loading="lazy" width="238" height="760"></figure><div class="fam-body"><h3>3-way valve</h3><p>Change-over valves, for example to isolate twin safety relief valves on liquefied gas storage.</p><ul class="variants"><li>Bellows 3100B</li><li>Control 3100AC</li></ul></div></article></div></div></div>
       </div>
     </div>
   </section>
@@ -1271,6 +1313,14 @@ table.range tr:nth-child(even) td.pic svg{--pic-bg:#f1f0ee}
             <img src="assets/logo-new-white.png" alt="descote">
             <address>9 Av. Jean Jaurès, 69320 Feyzin</address>
           </div>
+          <nav class="foot-nav" aria-label="Resources">
+            <ul>
+              <li><a href="quality-certification.html">Certifications</a></li>
+              <li><a href="literature.html">Literature</a></li>
+              <li><a href="faq.html">FAQ</a></li>
+              <li><a href="after-sales.html">After sales</a></li>
+            </ul>
+          </nav>
           <div class="foot-actions">
             <a class="btn ghost foot-film" href="company.html#film"><svg viewBox="0 0 14 14" aria-hidden="true"><path fill="currentColor" d="M3 1l10 6-10 6z"/></svg>Watch our film</a>
             <a class="btn ghost" href="inquiry.html">Contact us</a>
