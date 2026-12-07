@@ -1222,6 +1222,15 @@ html body.is-inner .panel.soft .blk-tabgroup .xtabs > .tablist{background:#e4e3e
 @media (max-width:980px){.doc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.doc-grid{grid-template-columns:1fr}.lit-chips .fl{min-width:0;width:100%}}
 
+.cert-grid.cert-min-grid{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
+.cert.cert-min{border-left:1px solid var(--line) !important;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:14px;padding:28px 16px 22px;text-align:center;min-height:0}
+.cert-min .cm-logo{height:72px;display:flex;align-items:center;justify-content:center;width:100%}
+.cert-min .cm-logo .cert-logo{height:auto;max-height:64px;max-width:80%;width:auto;object-position:center;background:transparent}
+.cert-min .cm-nologo span{font-size:16px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;color:var(--ink);line-height:1.3;max-width:16ch}
+.cert-min h3{font-size:17px;font-weight:500;line-height:1.35;color:var(--body);margin:0}
+.cert-min .cm-nologo + h3{display:none}
+@media (min-width:981px){.cert-grid.cert-min-grid{grid-template-columns:repeat(6,minmax(0,1fr)) !important}}
+
 .fig.photo img[src$="pe-instrumentation.jpg"]{object-position:18% 50%}
 
 @media (min-width:981px){
@@ -1365,7 +1374,7 @@ html body.is-inner .panel.soft .blk-tabgroup .xtabs > .tablist{background:#e4e3e
 
 <main id="top">
   <section class="page-head ph ph-industries">
-    <img class="ph-img" src="assets/ph2-refinery.jpg" alt="" loading="eager" fetchpriority="high" style="object-position:50% 35%">
+    <img class="ph-img" src="assets/plant-yellow-hall.jpg" alt="" loading="eager" fetchpriority="high">
     <div class="ph-scrim" aria-hidden="true"></div>
     <div class="wrap">
       <div class="inner">
@@ -1380,7 +1389,7 @@ html body.is-inner .panel.soft .blk-tabgroup .xtabs > .tablist{background:#e4e3e
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-list"><h2 class="blk-title">Our sectors</h2><ul class="ptiles n4"><li><a class="ptile" href="industry-chemicals.html"><div class="ph"><img src="assets/ph2-chemicals.jpg" alt="Globe valves on a chemical plant pipe rack" loading="lazy" width="1400" height="1050"></div><div class="tx"><h3>Chemicals</h3><p>Chlorine, fluorine and cyanide chemistry, from PVC and isocyanates to refrigerants.</p><span class="go">Discover<span aria-hidden="true"> →</span></span></div></a></li><li><a class="ptile" href="industry-agrochemicals.html"><div class="ph"><img src="assets/ph2-skid.jpg" alt="Process skid ready for shipment" loading="lazy" width="1400" height="1050"></div><div class="tx"><h3>Agrochemicals</h3><p>Crop protection: herbicides, insecticides and fungicides.</p><span class="go">Discover<span aria-hidden="true"> →</span></span></div></a></li><li><a class="ptile" href="industry-petrochemicals.html"><div class="ph"><img src="assets/ph2-refinery.jpg" alt="Operator overlooking a refinery" loading="lazy" width="646" height="360"></div><div class="tx"><h3>Petrochemicals</h3><p>Refineries, above all HF alkylation units.</p><span class="go">Discover<span aria-hidden="true"> →</span></span></div></a></li><li><a class="ptile" href="industry-nuclear.html"><div class="ph"><img src="assets/ph2-nuclear-plant.jpg" alt="Cooling towers of a nuclear power plant under a blue sky" loading="lazy" width="1800" height="1202"></div><div class="tx"><h3>Nuclear</h3><p>Valves and ejectors across the fuel cycle, from conversion to reactors, reprocessing and research facilities.</p><span class="go">Discover<span aria-hidden="true"> →</span></span></div></a></li></ul></div>
+<div class="blk blk-list"><h2 class="blk-title">Our sectors</h2><ul class="ptiles n4"><li><a class="ptile" href="industry-chemicals.html"><div class="ph"><img src="assets/ph2-chemicals.jpg" alt="Globe valves on a chemical plant pipe rack" loading="lazy" width="1400" height="1050"></div><div class="tx"><h3>Chemicals</h3><p>Chlorine, fluorine and cyanide chemistry, from PVC and isocyanates to refrigerants.</p><span class="go">Discover<span aria-hidden="true"> →</span></span></div></a></li><li><a class="ptile" href="industry-agrochemicals.html"><div class="ph"><img src="assets/ph2-plant-yellow-b.jpg" alt="Valve stations on a process plant" loading="lazy" width="1186" height="888"></div><div class="tx"><h3>Agrochemicals</h3><p>Crop protection: herbicides, insecticides and fungicides.</p><span class="go">Discover<span aria-hidden="true"> →</span></span></div></a></li><li><a class="ptile" href="industry-petrochemicals.html"><div class="ph"><img src="assets/refinery-hd.jpg" alt="" loading="lazy" width="2400" height="1341"></div><div class="tx"><h3>Petrochemicals</h3><p>Refineries, above all HF alkylation units.</p><span class="go">Discover<span aria-hidden="true"> →</span></span></div></a></li><li><a class="ptile" href="industry-nuclear.html"><div class="ph"><img src="assets/ph2-nuclear-plant.jpg" alt="Cooling towers of a nuclear power plant under a blue sky" loading="lazy" width="1800" height="1202"></div><div class="tx"><h3>Nuclear</h3><p>Valves and ejectors across the fuel cycle, from conversion to reactors, reprocessing and research facilities.</p><span class="go">Discover<span aria-hidden="true"> →</span></span></div></a></li></ul></div>
       </div>
     </div>
   </section>
