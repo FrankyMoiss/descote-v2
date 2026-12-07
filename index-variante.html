@@ -1289,7 +1289,7 @@ html body.is-inner .panel.soft .blk-tabgroup .xtabs > .tablist{background:#e4e3e
   .filterbar.selbar .reset{justify-self:start;padding-left:16px}
   .filterbar.selbar .filter-count{justify-self:end;align-self:center}
   
-  body.is-home #purpose .purpose-tiles{width:100% !important;grid-template-columns:repeat(2,calc(100% / 4)) !important}
+  body.is-home #purpose .purpose-tiles{width:auto !important;max-width:none !important;grid-template-columns:repeat(2,calc(min(100vw, 1440px) / 7)) !important}   
   body.is-home .challenge-visual .tag-card{width:calc(100% / 6) !important}
   body.is-home .purpose .visual .tag-card{width:calc(100% / 2) !important}
   
@@ -1333,6 +1333,9 @@ body.is-home .purpose .purpose-band{grid-column:1 / -1;margin:56px 0 0}
 body.is-home .purpose .purpose-band img{object-position:center 40%}
 body.is-home .collage{margin-left:0}
 body.is-home .collage .b{border-radius:0}
+
+body.is-home .collage .tag-card{top:auto;bottom:42%}
+body.is-home .collage .b{top:58%;height:42%}
 
 html body.is-home .industries{background:#111;color:#fff}
 body.is-home .industries .shots{-webkit-mask-image:none;mask-image:none}

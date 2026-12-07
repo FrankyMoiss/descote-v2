@@ -1290,7 +1290,7 @@ html body.is-inner .panel.soft .blk-tabgroup .xtabs > .tablist{background:#e4e3e
   .filterbar.selbar .reset{justify-self:start;padding-left:16px}
   .filterbar.selbar .filter-count{justify-self:end;align-self:center}
   
-  body.is-home #purpose .purpose-tiles{width:100% !important;grid-template-columns:repeat(2,calc(100% / 4)) !important}
+  body.is-home #purpose .purpose-tiles{width:auto !important;max-width:none !important;grid-template-columns:repeat(2,calc(min(100vw, 1440px) / 7)) !important}   
   body.is-home .challenge-visual .tag-card{width:calc(100% / 6) !important}
   body.is-home .purpose .visual .tag-card{width:calc(100% / 2) !important}
   
