@@ -1278,6 +1278,13 @@ html body.is-inner .panel.soft .blk-tabgroup .xtabs > .tablist{background:#e4e3e
   body.is-home #purpose .purpose-tiles{width:100% !important;grid-template-columns:repeat(2,calc(100% / 4)) !important}
   body.is-home .challenge-visual .tag-card{width:calc(100% / 6) !important}
   body.is-home .purpose .visual .tag-card{width:calc(100% / 2) !important}
+  
+  .faq .spec li{border-bottom:0;padding-top:6px;padding-bottom:6px}
+  .figures{grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:0}
+  .fig-n{position:relative;border-top:0;padding:20px 24px 0 0}
+  .fig-n::before{content:"";position:absolute;top:0;left:0;width:50%;height:2px;background:var(--red)}
+  .legal-list{max-width:none;width:calc(100% * 5 / 6)}
+  body.is-inner .panel .inner > .prose{max-width:calc(100% * 5 / 6)}
 }
 
 </style>
@@ -1384,11 +1391,19 @@ html body.is-inner .panel.soft .blk-tabgroup .xtabs > .tablist{background:#e4e3e
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-text prose-blk"><h2 class="blk-title bicolor"><span class="t1">Your valve,</span> <span class="t2">your documents</span></h2><p class="lead lead-1">Brochures show our base designs. The valve you order is engineered for your duty and ships with its own test records and material certificates.</p></div><div class="blk blk-form" id="request-documents"><h2 class="blk-title">Request documents</h2><form class="form jform" id="request-documents-form" novalidate><div class="form-grid"><div class="field"><label for="request-documents-full-name">Full name <abbr title="required">*</abbr></label><input id="request-documents-full-name" name="full-name" type="text" required></div><div class="field"><label for="request-documents-company">Company <abbr title="required">*</abbr></label><input id="request-documents-company" name="company" type="text" required></div><div class="field"><label for="request-documents-business-email">Business email <abbr title="required">*</abbr></label><input id="request-documents-business-email" name="business-email" type="email" required></div><div class="field"><label for="request-documents-country">Country <abbr title="required">*</abbr></label><input id="request-documents-country" name="country" type="text" required></div><div class="field"><label for="request-documents-industry">Industry</label><select id="request-documents-industry" name="industry"><option value="">Select…</option><option>Chemicals</option><option>Agrochemicals</option><option>Petrochemicals</option><option>Nuclear</option><option>Other</option></select></div><div class="field full"><label for="request-documents-documents">Documents <abbr title="required">*</abbr></label><textarea id="request-documents-documents" name="documents" required aria-describedby="request-documents-documents-h"></textarea><small class="help" id="request-documents-documents-h">We send each document in the language of your country.</small></div></div><label class="consent"><input type="checkbox" name="i-agree-to-the-privacy-policy" required> <span>I agree to the <a href="privacy-policy.html">Privacy Policy</a>. <abbr title="required">*</abbr></span></label><div class="actions"><button class="btn solid" type="submit">Send my request</button><span class="note">Mock-up: nothing is sent.</span></div><p class="req-note"><abbr title="required">*</abbr> required</p><p class="sent">Thank you — your request has been noted. The descote team will get back to you shortly.</p></form></div>
+<div class="blk blk-text prose-blk"><h2 class="blk-title bicolor"><span class="t1">Your valve,</span> <span class="t2">your documents</span></h2><p class="lead lead-1">Brochures show our base designs. The valve you order is engineered for your duty and ships with its own test records and material certificates.</p></div>
       </div>
     </div>
   </section>
-  <section class="panel section ip soft final">
+  <section class="panel section ip soft">
+    <div class="wrap">
+      <div class="grid-lines" aria-hidden="true"></div>
+      <div class="inner">
+<div class="blk blk-form" id="request-documents"><h2 class="blk-title">Request documents</h2><form class="form jform" id="request-documents-form" novalidate><div class="form-grid"><div class="field"><label for="request-documents-full-name">Full name <abbr title="required">*</abbr></label><input id="request-documents-full-name" name="full-name" type="text" required></div><div class="field"><label for="request-documents-company">Company <abbr title="required">*</abbr></label><input id="request-documents-company" name="company" type="text" required></div><div class="field"><label for="request-documents-business-email">Business email <abbr title="required">*</abbr></label><input id="request-documents-business-email" name="business-email" type="email" required></div><div class="field"><label for="request-documents-country">Country <abbr title="required">*</abbr></label><input id="request-documents-country" name="country" type="text" required></div><div class="field"><label for="request-documents-industry">Industry</label><select id="request-documents-industry" name="industry"><option value="">Select…</option><option>Chemicals</option><option>Agrochemicals</option><option>Petrochemicals</option><option>Nuclear</option><option>Other</option></select></div><div class="field full"><label for="request-documents-documents">Documents <abbr title="required">*</abbr></label><textarea id="request-documents-documents" name="documents" required aria-describedby="request-documents-documents-h"></textarea><small class="help" id="request-documents-documents-h">We send each document in the language of your country.</small></div></div><label class="consent"><input type="checkbox" name="i-agree-to-the-privacy-policy" required> <span>I agree to the <a href="privacy-policy.html">Privacy Policy</a>. <abbr title="required">*</abbr></span></label><div class="actions"><button class="btn solid" type="submit">Send my request</button><span class="note">Mock-up: nothing is sent.</span></div><p class="req-note"><abbr title="required">*</abbr> required</p><p class="sent">Thank you — your request has been noted. The descote team will get back to you shortly.</p></form></div>
+      </div>
+    </div>
+  </section>
+  <section class="panel section ip final">
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">

@@ -1279,6 +1279,13 @@ html body.is-inner .panel.soft .blk-tabgroup .xtabs > .tablist{background:#e4e3e
   body.is-home #purpose .purpose-tiles{width:100% !important;grid-template-columns:repeat(2,calc(100% / 4)) !important}
   body.is-home .challenge-visual .tag-card{width:calc(100% / 6) !important}
   body.is-home .purpose .visual .tag-card{width:calc(100% / 2) !important}
+  
+  .faq .spec li{border-bottom:0;padding-top:6px;padding-bottom:6px}
+  .figures{grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:0}
+  .fig-n{position:relative;border-top:0;padding:20px 24px 0 0}
+  .fig-n::before{content:"";position:absolute;top:0;left:0;width:50%;height:2px;background:var(--red)}
+  .legal-list{max-width:none;width:calc(100% * 5 / 6)}
+  body.is-inner .panel .inner > .prose{max-width:calc(100% * 5 / 6)}
 }
 
 </style>
