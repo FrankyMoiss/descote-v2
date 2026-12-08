@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Valves for HF alkylation and fluorine chemistry | Descote V2</title>
+<title>Valves for HF alkylation and fluorine chemistry | descote V2</title>
 <meta name="description" content="Bellows sealed valves for anhydrous HF and fluorine chemistry: refrigerants, HF alkylation, BF3, semiconductors and the nuclear fuel cycle.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="assets/favicon-descote.png">
@@ -487,6 +487,8 @@ h2.sec{font-size:clamp(24px,2.5vw,34px);font-weight:400;line-height:1.12;letter-
 .prose p{font-size:18.5px;line-height:1.65;color:var(--body);margin-bottom:14px;white-space:pre-line}
 .prose ul{padding-left:20px;color:var(--body);line-height:1.6;margin-bottom:14px}
 .prose li{margin-bottom:6px}
+.legal-blk ul li{font-size:17.5px;line-height:1.6}
+.prose.legal-blk h2.blk-title{font-size:max(28px,min(2.9vw,42px));font-weight:400;line-height:1.12;letter-spacing:-.015em;margin:0 0 26px;max-width:24ch}   
 .prose a{color:var(--red-deep)}
 .prose table{border-collapse:collapse;font-size:17px;margin:12px 0 20px;width:100%}
 @media (max-width:560px){.prose table{display:block;overflow-x:auto;font-size:16px}.prose th,.prose td{padding:8px}}
@@ -695,6 +697,7 @@ a.more:hover{border-bottom-color:currentColor}
 .car-ctrl button{width:42px;height:42px;border:1px solid var(--line);border-radius:3px;background:#fff;font-size:20px;color:var(--ink);transition:border-color .2s,color .2s}
 .car-ctrl button:hover:not(:disabled){border-color:var(--red);color:var(--red-deep)}
 .car-ctrl button:disabled{opacity:.35;cursor:default}
+.carousel.static .car-ctrl{display:none}   
 .track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 16px) / 2.15);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;
   scroll-behavior:smooth;padding-bottom:10px;scrollbar-width:thin;overscroll-behavior-x:contain}
 .track > *{scroll-snap-align:start}
@@ -886,6 +889,13 @@ svg.tile .l{font-size:8.5px;text-anchor:middle;letter-spacing:.04em}
 
 
 .jform{display:block}
+.brand{text-transform:none}
+html body .crumbs span.brand{margin:0;color:inherit;display:inline}
+html body .page-head.ph h1.h1-slogan{display:block;max-width:none;text-shadow:none}
+html body .page-head.ph h1.h1-slogan::before{content:none}
+.h1-slogan img{display:block;width:clamp(330px,36vw,520px);height:auto;max-width:100%;filter:drop-shadow(0 1px 14px rgba(0,0,0,.35))}
+.foot-top img.foot-logo{width:260px;height:auto}      
+.filter-items > [hidden]{display:none !important}   
 .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 24px}
 .fgroup{border:0;padding:0;margin:0 0 34px}
 .fgroup legend{font-size:20px;font-weight:500;color:var(--ink);margin-bottom:16px;padding:0}
@@ -1323,6 +1333,13 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
 html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th) :is(.chips a,.tags a,.variants li:has(a),.g-tag){background:rgba(35,31,32,.07);color:#4B4A48}
 html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th) .variants li a{color:#4B4A48}
 html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th) .btn:not(.light):not(.ghost):not(.solid){background:transparent;border-color:var(--red);color:var(--red-deep)}
+
+
+@media (min-width:981px){body.is-inner .map-wrap{width:100%;margin:0 0 8px}}
+
+.net h2 .dot{align-self:center;height:10px;max-height:10px;padding:0 !important;margin:0}
+
+@media (max-width:980px){.net ul.two{row-gap:0}}
 </style>
 </head>
 <body class="is-inner">
@@ -1419,7 +1436,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="mosaic"><figure><img src="assets/ph2-nuclear-hall.jpg" alt="Industrial installation hall" loading="lazy"></figure><figure><img src="assets/ph2-refinery.jpg" alt="Operator overlooking a refinery" loading="lazy"></figure></div>
+<div class="mosaic"><figure><img src="assets/ph2-nuclear-hall.jpg" alt="Industrial installation hall" loading="lazy"></figure><figure><img src="assets/refinery-hd.jpg" alt="" loading="lazy"></figure></div>
       </div>
     </div>
   </section>
@@ -1435,7 +1452,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-text prose-blk"><h2 class="blk-title">HF alkylation</h2><p class="lead lead-1">Our valves for HF alkylation units, their approvals and field references are presented on our Petrochemicals page.</p><p class="links"><a class="more" href="industry-petrochemicals.html">Petrochemicals<span aria-hidden="true"> →</span></a></p></div>
+<div class="blk blk-text prose-blk"><h2 class="blk-title">HF alkylation</h2><p class="lead lead-1">Our valves for HF alkylation units, their approvals and field references are presented on our Petrochemicals page.</p><p class="links"><a class="more" href="industry-petrochemicals.html">Petrochemicals<span aria-hidden="true">&nbsp;→</span></a></p></div>
       </div>
     </div>
   </section>
@@ -1443,7 +1460,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-text prose-blk"><h2 class="blk-title bicolor"><span class="t1">Nuclear:</span> <span class="t2">fluorine at the heart of the fuel cycle</span></h2><p class="lead lead-1">Uranium conversion and enrichment rely on hydrogen fluoride, fluorine and uranium hexafluoride (UF6). See our nuclear page.</p><p class="links"><a class="more" href="industry-nuclear.html">Nuclear<span aria-hidden="true"> →</span></a></p></div>
+<div class="blk blk-text prose-blk"><h2 class="blk-title bicolor"><span class="t1">Nuclear:</span> <span class="t2">fluorine at the heart of the fuel cycle</span></h2><p class="lead lead-1">Uranium conversion and enrichment rely on hydrogen fluoride, fluorine and uranium hexafluoride (UF6). See our nuclear page.</p><p class="links"><a class="more" href="industry-nuclear.html">Nuclear<span aria-hidden="true">&nbsp;→</span></a></p></div>
       </div>
     </div>
   </section>
@@ -1451,7 +1468,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-families"><h2 class="blk-title">Solutions for this fluid</h2><div class="fam-grid"><article class="fam"><div class="fam-body"><h3><a href="solutions.html#pre-engineered">Pre-engineered solutions</a></h3><p>2100HF series bellows sealed globe and gate valves, 8000 lift check valves, instrumentation valves 2020, Dual Tek tank valves 2200 and 2300 for A-HF, and 925/926 tank car valves.</p><ul class="variants"><li><a href="solution-process-piping.html">Process / Piping</a></li><li><a href="solution-instrumentation.html">Instrumentation</a></li><li><a href="solution-storage.html">Storage</a></li><li><a href="solution-transport.html">Transport</a></li></ul><p class="links"><a class="more" href="solutions.html#pre-engineered">Pre-engineered solutions<span aria-hidden="true"> →</span></a></p></div></article><article class="fam"><div class="fam-body"><h3><a href="solution-tailor-made.html">Tailor-made engineering</a></h3><p>When no standard design fits your HF process: a valve developed with you, from calculations to qualification.</p><p class="links"><a class="more" href="solution-tailor-made.html">How we engineer it<span aria-hidden="true"> →</span></a></p></div></article></div></div>
+<div class="blk blk-families"><h2 class="blk-title">Solutions for this fluid</h2><div class="fam-grid"><article class="fam"><div class="fam-body"><h3><a href="solutions.html#pre-engineered">Pre-engineered solutions</a></h3><p>2100HF series bellows sealed globe and gate valves, 8000 lift check valves, instrumentation valves 2020, Dual Tek tank valves 2200 and 2300 for A-HF, and 925/926 tank car valves.</p><ul class="variants"><li><a href="solution-process-piping.html">Process / Piping</a></li><li><a href="solution-instrumentation.html">Instrumentation</a></li><li><a href="solution-storage.html">Storage</a></li><li><a href="solution-transport.html">Transport</a></li></ul><p class="links"><a class="more" href="solutions.html#pre-engineered">Pre-engineered solutions<span aria-hidden="true">&nbsp;→</span></a></p></div></article><article class="fam"><div class="fam-body"><h3><a href="solution-tailor-made.html">Tailor-made engineering</a></h3><p>When no standard design fits your HF process: a valve developed with you, from calculations to qualification.</p><p class="links"><a class="more" href="solution-tailor-made.html">How we engineer it<span aria-hidden="true">&nbsp;→</span></a></p></div></article></div></div>
       </div>
     </div>
   </section>
@@ -1459,7 +1476,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-certifications"><h2 class="blk-title">Certifications &amp; approvals</h2><div class="cflip-grid"><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="cf-name">HF alkylation (UOP)</span></div><div class="cf-back"><h3>HF alkylation (UOP)</h3><p>Our bellows sealed globe and gate valves are UOP approved for use on HF alkylation.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-fugitive.png" alt="Fugitive emissions (leaks to the air)" loading="lazy"></div><div class="cf-back"><h3>Fugitive emissions (leaks to the air)</h3><p>Models 2100B, 2100BAT, 2200 &amp; 2300, 2500, 3100 &amp; 3500, 2100HF, 2100HFAT and 7300HF are certified to ISO 15848-1 (class AH-CO3) and VDI 2440 (TA-Luft).</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-aar.png" alt="Transport approvals" loading="lazy"></div><div class="cf-back"><h3>Transport approvals</h3><p>Models 921 and 922 (manual) and 925 (pneumatic operated valve) for railcar transport are approved by the Association of American Railroads (AAR). Our ISO container valves are ISO 10297 certified and comply with RID/ADR.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-sil3.png" alt="SIL 3 capable (safety integrity level)" loading="lazy"></div><div class="cf-back"><h3>SIL 3 capable (safety integrity level)</h3><p>Series 1500, 2100, 2500, 4025 and 2200/2300, and our actuators, are SIL 3 capable according to IEC 61508:2010.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="cf-name">Nuclear (UF6)</span></div><div class="cf-back"><h3>Nuclear (UF6)</h3><p>ASME NQA-1, 10 CFR 50, 10 CFR 71 and 10 CFR 21; UF6 cylinder valves to ANSI N14.1 and ISO 7195; approved by the US Department of Energy.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-ped.png" alt="PED and ATEX" loading="lazy"></div><div class="cf-back"><h3>PED and ATEX</h3><p>Pressure Equipment Directive 2014/68/EU and ATEX directive 2014/34/EU (explosive atmospheres).</p></div></div></article></div><p class="links"><a class="more" href="quality-certification.html">All certifications &amp; approvals<span aria-hidden="true"> →</span></a></p></div>
+<div class="blk blk-certifications"><h2 class="blk-title">Certifications &amp; approvals</h2><div class="cflip-grid"><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="cf-name">HF alkylation (UOP)</span></div><div class="cf-back"><h3>HF alkylation (UOP)</h3><p>descote valves are listed for UOP and ConocoPhillips HF alkylation units.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-fugitive.png" alt="Fugitive emissions (leaks to the air)" loading="lazy"></div><div class="cf-back"><h3>Fugitive emissions (leaks to the air)</h3><p>Models 2100B, 2100BAT, 2200 &amp; 2300, 2500, 3100 &amp; 3500, 2100HF, 2100HFAT and 7300HF are certified to ISO 15848-1 (class AH-CO3) and VDI 2440 (TA-Luft).</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-aar.png" alt="Transport approvals" loading="lazy"></div><div class="cf-back"><h3>Transport approvals</h3><p>Models 921 and 922 (manual) and 925 (pneumatic operated valve) for railcar transport are approved by the Association of American Railroads (AAR). Our ISO container valves are ISO 10297 certified and comply with RID/ADR.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-sil3.png" alt="SIL 3 capable (safety integrity level)" loading="lazy"></div><div class="cf-back"><h3>SIL 3 capable (safety integrity level)</h3><p>Series 1500, 2100, 2500, 4025 and 2200/2300, and our actuators, are SIL 3 capable according to IEC 61508:2010.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><span class="cf-name">Nuclear (UF6)</span></div><div class="cf-back"><h3>Nuclear (UF6)</h3><p>ASME NQA-1, 10 CFR 50, 10 CFR 71 and 10 CFR 21; UF6 cylinder valves to ANSI N14.1 and ISO 7195; approved by the US Department of Energy.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-ped.png" alt="PED and ATEX" loading="lazy"></div><div class="cf-back"><h3>PED and ATEX</h3><p>Pressure Equipment Directive 2014/68/EU and ATEX directive 2014/34/EU (explosive atmospheres).</p></div></div></article></div><p class="links"><a class="more" href="quality-certification.html">All certifications &amp; approvals<span aria-hidden="true">&nbsp;→</span></a></p></div>
       </div>
     </div>
   </section>
@@ -1467,7 +1484,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-cases"><h2 class="blk-title">Proven in the field</h2><div class="case-grid"><article class="case"><figure class="card-fig photo case-fig" tabindex="0"><img src="assets/cs-hf-alky-refineries.jpg" alt="Actuated bellows sealed globe valve on a process unit." loading="lazy" width="378" height="504"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">9</text><text class="s" x="36" y="44" font-size="30">F</text><text class="l" x="36" y="62">Fluorine</text></svg><figcaption>Actuated bellows sealed globe valve on a process unit.</figcaption></figure><div class="case-body"><p class="meta">North America · Hydrogen fluoride (HF)</p><h3>HF alkylation in several refineries</h3></div></article><article class="case"><figure class="card-fig photo case-fig" tabindex="0"><img src="assets/cs-ahf-tank-outlet.jpg" alt="Top-mounted valves on a storage tank, painted descote yellow." loading="lazy" width="362" height="272"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">9</text><text class="s" x="36" y="44" font-size="30">F</text><text class="l" x="36" y="62">Fluorine</text></svg><figcaption>Top-mounted valves on a storage tank, painted descote yellow.</figcaption></figure><div class="case-body"><p class="meta">North America · Anhydrous HF</p><h3>Anhydrous HF tank outlet</h3></div></article><article class="case"><figure class="card-fig photo case-fig" tabindex="0"><img src="assets/cs-refrigerants-1993.jpg" alt="Valves around a process vessel, on a circular access platform." loading="lazy" width="320" height="238"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">9</text><text class="s" x="36" y="44" font-size="30">F</text><text class="l" x="36" y="62">Fluorine</text></svg><figcaption>Valves around a process vessel, on a circular access platform.</figcaption></figure><div class="case-body"><p class="meta">Europe · Fluorinated fluids (refrigerants)</p><h3>Refrigerants: in service since 1993</h3></div></article></div><p class="links"><a class="more" href="case-studies.html">All case studies<span aria-hidden="true"> →</span></a></p></div>
+<div class="blk blk-cases"><h2 class="blk-title">Proven in the field</h2><div class="case-grid"><article class="case"><figure class="card-fig photo case-fig" tabindex="0"><img src="assets/cs-hf-alky-refineries.jpg" alt="Actuated bellows sealed globe valve on a process unit." loading="lazy" width="378" height="504"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">9</text><text class="s" x="36" y="44" font-size="30">F</text><text class="l" x="36" y="62">Fluorine</text></svg><figcaption>Actuated bellows sealed globe valve on a process unit.</figcaption></figure><div class="case-body"><p class="meta">North America · Hydrogen fluoride (HF)</p><h3>HF alkylation in several refineries</h3></div></article><article class="case"><figure class="card-fig photo case-fig" tabindex="0"><img src="assets/cs-ahf-tank-outlet.jpg" alt="Top-mounted valves on a storage tank, painted descote yellow." loading="lazy" width="362" height="272"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">9</text><text class="s" x="36" y="44" font-size="30">F</text><text class="l" x="36" y="62">Fluorine</text></svg><figcaption>Top-mounted valves on a storage tank, painted descote yellow.</figcaption></figure><div class="case-body"><p class="meta">North America · Anhydrous HF</p><h3>Anhydrous HF tank outlet</h3></div></article><article class="case"><figure class="card-fig photo case-fig" tabindex="0"><img src="assets/cs-refrigerants-1993.jpg" alt="Valves around a process vessel, on a circular access platform." loading="lazy" width="320" height="238"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">9</text><text class="s" x="36" y="44" font-size="30">F</text><text class="l" x="36" y="62">Fluorine</text></svg><figcaption>Valves around a process vessel, on a circular access platform.</figcaption></figure><div class="case-body"><p class="meta">Europe · Fluorinated fluids (refrigerants)</p><h3>Refrigerants: in service since 1993</h3></div></article></div><p class="links"><a class="more" href="case-studies.html">All case studies<span aria-hidden="true">&nbsp;→</span></a></p></div>
       </div>
     </div>
   </section>
@@ -1475,15 +1492,23 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-literature"><h2 class="blk-title">Related literature</h2><ul class="docs"><li class="doc"><div class="doc-main"><h3>HF alkylation: process valves</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html#request-documents">Request</a></div></li><li class="doc"><div class="doc-main"><h3>HF alkylation: small-size valves</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html#request-documents">Request</a></div></li></ul><p class="links"><a class="more" href="literature.html">All literature<span aria-hidden="true"> →</span></a></p></div>
+<div class="blk blk-literature"><h2 class="blk-title">Related literature</h2><ul class="docs"><li class="doc"><div class="doc-main"><h3>HF alkylation: process valves</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html?doc=HF%20alkylation%3A%20process%20valves#request-documents">Request</a></div></li><li class="doc"><div class="doc-main"><h3>HF alkylation: small-size valves</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html?doc=HF%20alkylation%3A%20small-size%20valves#request-documents">Request</a></div></li></ul><p class="links"><a class="more" href="literature.html">All literature<span aria-hidden="true">&nbsp;→</span></a></p></div>
       </div>
     </div>
   </section>
-  <section class="panel section ip soft final">
+  <section class="panel section ip soft">
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="cross-in-final"><div class="ind-for"><h2 class="sec">Industries that handle fluorine</h2><div class="cross-grid"><a class="cross-card" href="industry-chemicals.html"><h3>Chemicals</h3></a><a class="cross-card" href="industry-agrochemicals.html"><h3>Agrochemicals</h3></a><a class="cross-card" href="industry-petrochemicals.html"><h3>Petrochemicals</h3></a><a class="cross-card" href="industry-nuclear.html"><h3>Nuclear</h3></a></div></div></div><div class="blk blk-cta cta-card"><div class="cta-copy"><h2>Discuss your requirements</h2><p>Send us your fluid, its water content and your operating conditions. We will propose the right valve.</p></div><div class="cta-actions"><a class="btn light" href="inquiry.html">Send an inquiry</a></div></div>
+<div class="ind-for"><h2 class="sec">Industries that handle fluorine</h2><div class="cross-grid"><a class="cross-card" href="industry-chemicals.html"><h3>Chemicals</h3></a><a class="cross-card" href="industry-agrochemicals.html"><h3>Agrochemicals</h3></a><a class="cross-card" href="industry-petrochemicals.html"><h3>Petrochemicals</h3></a><a class="cross-card" href="industry-nuclear.html"><h3>Nuclear</h3></a></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="panel section ip final">
+    <div class="wrap">
+      <div class="grid-lines" aria-hidden="true"></div>
+      <div class="inner">
+<div class="blk blk-cta cta-card"><div class="cta-copy"><h2>Discuss your requirements</h2><p>Send us your fluid, its water content and your operating conditions. We will propose the right valve.</p></div><div class="cta-actions"><a class="btn light" href="inquiry.html">Send an inquiry</a></div></div>
       </div>
     </div>
   </section>
@@ -1507,7 +1532,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
       <div class="inner">
         <div class="foot-top">
           <div>
-            <img src="assets/logo-new-white.png" alt="descote">
+            <img class="foot-logo" src="assets/logo-baseline-white.svg" alt="descote, Valve Solutions for Hazardous Applications" width="983" height="263">
             <address>9 Av. Jean Jaurès, 69320 Feyzin</address>
           </div>
           <nav class="foot-nav" aria-label="Resources">
@@ -1528,7 +1553,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
           </div>
         </div>
         <div class="foot-bottom">
-          <span>© 2026 Descote s.a.s.</span>
+          <span>© 2026 descote s.a.s.</span>
           <ul>
             <li><a href="legal-notices.html">Legal notices</a></li>
             <li><a href="privacy-policy.html">Privacy Policy</a></li>
@@ -1635,7 +1660,10 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
 
   // --- Formulaires de maquette : pas d'envoi, juste un accusé ---
   document.querySelectorAll('form.form').forEach(function(f){
-    f.addEventListener('submit',function(e){e.preventDefault();f.classList.add('is-sent');f.querySelector('.sent').scrollIntoView({block:'nearest'});});
+    // 08/12/2026 : plus de « merci » sur un formulaire vide : champs obligatoires et case d'accord vérifiés d'abord
+    f.addEventListener('submit',function(e){e.preventDefault();
+      if(!f.checkValidity()){ f.classList.remove('is-sent'); f.reportValidity(); return; }
+      f.classList.add('is-sent');f.querySelector('.sent').scrollIntoView({block:'nearest'});});
   });
 
   // --- Carte Globally : filtres ---
@@ -1743,6 +1771,14 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
   });
 
   // --- Documentation : « Request » ajoute le document au formulaire de demande ---
+  // 08/12/2026 : arrivée depuis un bouton Request d'une autre page (literature.html?doc=…) : le document est déjà ajouté
+  (function(){
+    var f=document.getElementById('request-documents'), doc=null;
+    try{ doc=new URLSearchParams(location.search).get('doc'); }catch(e){}
+    if(!f||!doc) return;
+    var ta=f.querySelector('textarea'); if(ta&&ta.value.indexOf(doc)<0) ta.value=(ta.value?ta.value+'\n':'')+doc;
+    document.querySelectorAll('[data-request]').forEach(function(b){ if(b.dataset.request===doc) b.textContent='Added'; });
+  })();
   document.querySelectorAll('[data-request]').forEach(function(b){
     b.addEventListener('click',function(){
       var f=document.getElementById('request-documents'); if(!f) return;

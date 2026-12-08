@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Certifications &amp; approvals: quality, tests and approvals | Descote V2</title>
+<title>Certifications &amp; approvals: quality, tests and approvals | descote V2</title>
 <meta name="description" content="ISO 9001 quality management, in-house testing and full traceability. Browse descote certificates and approvals: free download or on request.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="assets/favicon-descote.png">
@@ -487,6 +487,8 @@ h2.sec{font-size:clamp(24px,2.5vw,34px);font-weight:400;line-height:1.12;letter-
 .prose p{font-size:18.5px;line-height:1.65;color:var(--body);margin-bottom:14px;white-space:pre-line}
 .prose ul{padding-left:20px;color:var(--body);line-height:1.6;margin-bottom:14px}
 .prose li{margin-bottom:6px}
+.legal-blk ul li{font-size:17.5px;line-height:1.6}
+.prose.legal-blk h2.blk-title{font-size:max(28px,min(2.9vw,42px));font-weight:400;line-height:1.12;letter-spacing:-.015em;margin:0 0 26px;max-width:24ch}   
 .prose a{color:var(--red-deep)}
 .prose table{border-collapse:collapse;font-size:17px;margin:12px 0 20px;width:100%}
 @media (max-width:560px){.prose table{display:block;overflow-x:auto;font-size:16px}.prose th,.prose td{padding:8px}}
@@ -695,6 +697,7 @@ a.more:hover{border-bottom-color:currentColor}
 .car-ctrl button{width:42px;height:42px;border:1px solid var(--line);border-radius:3px;background:#fff;font-size:20px;color:var(--ink);transition:border-color .2s,color .2s}
 .car-ctrl button:hover:not(:disabled){border-color:var(--red);color:var(--red-deep)}
 .car-ctrl button:disabled{opacity:.35;cursor:default}
+.carousel.static .car-ctrl{display:none}   
 .track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 16px) / 2.15);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;
   scroll-behavior:smooth;padding-bottom:10px;scrollbar-width:thin;overscroll-behavior-x:contain}
 .track > *{scroll-snap-align:start}
@@ -886,6 +889,13 @@ svg.tile .l{font-size:8.5px;text-anchor:middle;letter-spacing:.04em}
 
 
 .jform{display:block}
+.brand{text-transform:none}
+html body .crumbs span.brand{margin:0;color:inherit;display:inline}
+html body .page-head.ph h1.h1-slogan{display:block;max-width:none;text-shadow:none}
+html body .page-head.ph h1.h1-slogan::before{content:none}
+.h1-slogan img{display:block;width:clamp(330px,36vw,520px);height:auto;max-width:100%;filter:drop-shadow(0 1px 14px rgba(0,0,0,.35))}
+.foot-top img.foot-logo{width:260px;height:auto}      
+.filter-items > [hidden]{display:none !important}   
 .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 24px}
 .fgroup{border:0;padding:0;margin:0 0 34px}
 .fgroup legend{font-size:20px;font-weight:500;color:var(--ink);margin-bottom:16px;padding:0}
@@ -1323,6 +1333,13 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
 html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th) :is(.chips a,.tags a,.variants li:has(a),.g-tag){background:rgba(35,31,32,.07);color:#4B4A48}
 html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th) .variants li a{color:#4B4A48}
 html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th) .btn:not(.light):not(.ghost):not(.solid){background:transparent;border-color:var(--red);color:var(--red-deep)}
+
+
+@media (min-width:981px){body.is-inner .map-wrap{width:100%;margin:0 0 8px}}
+
+.net h2 .dot{align-self:center;height:10px;max-height:10px;padding:0 !important;margin:0}
+
+@media (max-width:980px){.net ul.two{row-gap:0}}
 </style>
 </head>
 <body class="is-inner">
@@ -1411,7 +1428,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-text media-row"><div class="media"><figure class="fig photo"><img src="assets/film-testing.jpg" alt="Valves under test on a descote test unit" loading="lazy" width="1800" height="910"></figure></div><div class="copy"><h2 class="blk-title bicolor"><span class="t1">Our approach</span> <span class="t2">to quality</span></h2><p class="lead lead-1">Our quality management system is certified to ISO 9001:2015 by LRQA, with a first ISO approval in 1989. It covers design, manufacturing, sales and customer service for our valves and ejectors. For each application, we define the valve's design, materials, inspection and test plan, and final preparation.</p><blockquote class="quote">“When Quality shall exceed the Standards…”</blockquote></div></div>
+<div class="blk blk-text media-row"><div class="media"><figure class="fig photo"><img src="assets/film-testing.jpg" alt="Valves under test on a descote test unit" loading="lazy" width="1800" height="907"></figure></div><div class="copy"><h2 class="blk-title bicolor"><span class="t1">Our approach</span> <span class="t2">to quality</span></h2><p class="lead lead-1">Our quality management system is certified to ISO 9001:2015 by LRQA, with a first ISO approval in 1989. It covers design, manufacturing, sales and customer service for our valves and ejectors. For each application, we define the valve's design, materials, inspection and test plan, and final preparation.</p><blockquote class="quote">“When Quality shall exceed the Standards…”</blockquote></div></div>
       </div>
     </div>
   </section>
@@ -1459,7 +1476,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
       <div class="inner">
         <div class="foot-top">
           <div>
-            <img src="assets/logo-new-white.png" alt="descote">
+            <img class="foot-logo" src="assets/logo-baseline-white.svg" alt="descote, Valve Solutions for Hazardous Applications" width="983" height="263">
             <address>9 Av. Jean Jaurès, 69320 Feyzin</address>
           </div>
           <nav class="foot-nav" aria-label="Resources">
@@ -1480,7 +1497,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
           </div>
         </div>
         <div class="foot-bottom">
-          <span>© 2026 Descote s.a.s.</span>
+          <span>© 2026 descote s.a.s.</span>
           <ul>
             <li><a href="legal-notices.html">Legal notices</a></li>
             <li><a href="privacy-policy.html">Privacy Policy</a></li>
@@ -1587,7 +1604,10 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
 
   // --- Formulaires de maquette : pas d'envoi, juste un accusé ---
   document.querySelectorAll('form.form').forEach(function(f){
-    f.addEventListener('submit',function(e){e.preventDefault();f.classList.add('is-sent');f.querySelector('.sent').scrollIntoView({block:'nearest'});});
+    // 08/12/2026 : plus de « merci » sur un formulaire vide : champs obligatoires et case d'accord vérifiés d'abord
+    f.addEventListener('submit',function(e){e.preventDefault();
+      if(!f.checkValidity()){ f.classList.remove('is-sent'); f.reportValidity(); return; }
+      f.classList.add('is-sent');f.querySelector('.sent').scrollIntoView({block:'nearest'});});
   });
 
   // --- Carte Globally : filtres ---
@@ -1695,6 +1715,14 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
   });
 
   // --- Documentation : « Request » ajoute le document au formulaire de demande ---
+  // 08/12/2026 : arrivée depuis un bouton Request d'une autre page (literature.html?doc=…) : le document est déjà ajouté
+  (function(){
+    var f=document.getElementById('request-documents'), doc=null;
+    try{ doc=new URLSearchParams(location.search).get('doc'); }catch(e){}
+    if(!f||!doc) return;
+    var ta=f.querySelector('textarea'); if(ta&&ta.value.indexOf(doc)<0) ta.value=(ta.value?ta.value+'\n':'')+doc;
+    document.querySelectorAll('[data-request]').forEach(function(b){ if(b.dataset.request===doc) b.textContent='Added'; });
+  })();
   document.querySelectorAll('[data-request]').forEach(function(b){
     b.addEventListener('click',function(){
       var f=document.getElementById('request-documents'); if(!f) return;

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Terms and Conditions | Descote V2</title>
+<title>Terms and Conditions | descote V2</title>
 <meta name="description" content="Terms and conditions for using the descote website: access, intellectual property, technical information, liability and applicable law.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="assets/favicon-descote.png">
@@ -487,6 +487,8 @@ h2.sec{font-size:clamp(24px,2.5vw,34px);font-weight:400;line-height:1.12;letter-
 .prose p{font-size:18.5px;line-height:1.65;color:var(--body);margin-bottom:14px;white-space:pre-line}
 .prose ul{padding-left:20px;color:var(--body);line-height:1.6;margin-bottom:14px}
 .prose li{margin-bottom:6px}
+.legal-blk ul li{font-size:17.5px;line-height:1.6}
+.prose.legal-blk h2.blk-title{font-size:max(28px,min(2.9vw,42px));font-weight:400;line-height:1.12;letter-spacing:-.015em;margin:0 0 26px;max-width:24ch}   
 .prose a{color:var(--red-deep)}
 .prose table{border-collapse:collapse;font-size:17px;margin:12px 0 20px;width:100%}
 @media (max-width:560px){.prose table{display:block;overflow-x:auto;font-size:16px}.prose th,.prose td{padding:8px}}
@@ -695,6 +697,7 @@ a.more:hover{border-bottom-color:currentColor}
 .car-ctrl button{width:42px;height:42px;border:1px solid var(--line);border-radius:3px;background:#fff;font-size:20px;color:var(--ink);transition:border-color .2s,color .2s}
 .car-ctrl button:hover:not(:disabled){border-color:var(--red);color:var(--red-deep)}
 .car-ctrl button:disabled{opacity:.35;cursor:default}
+.carousel.static .car-ctrl{display:none}   
 .track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 16px) / 2.15);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;
   scroll-behavior:smooth;padding-bottom:10px;scrollbar-width:thin;overscroll-behavior-x:contain}
 .track > *{scroll-snap-align:start}
@@ -886,6 +889,13 @@ svg.tile .l{font-size:8.5px;text-anchor:middle;letter-spacing:.04em}
 
 
 .jform{display:block}
+.brand{text-transform:none}
+html body .crumbs span.brand{margin:0;color:inherit;display:inline}
+html body .page-head.ph h1.h1-slogan{display:block;max-width:none;text-shadow:none}
+html body .page-head.ph h1.h1-slogan::before{content:none}
+.h1-slogan img{display:block;width:clamp(330px,36vw,520px);height:auto;max-width:100%;filter:drop-shadow(0 1px 14px rgba(0,0,0,.35))}
+.foot-top img.foot-logo{width:260px;height:auto}      
+.filter-items > [hidden]{display:none !important}   
 .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 24px}
 .fgroup{border:0;padding:0;margin:0 0 34px}
 .fgroup legend{font-size:20px;font-weight:500;color:var(--ink);margin-bottom:16px;padding:0}
@@ -1323,6 +1333,13 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
 html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th) :is(.chips a,.tags a,.variants li:has(a),.g-tag){background:rgba(35,31,32,.07);color:#4B4A48}
 html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th) .variants li a{color:#4B4A48}
 html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th) .btn:not(.light):not(.ghost):not(.solid){background:transparent;border-color:var(--red);color:var(--red-deep)}
+
+
+@media (min-width:981px){body.is-inner .map-wrap{width:100%;margin:0 0 8px}}
+
+.net h2 .dot{align-self:center;height:10px;max-height:10px;padding:0 !important;margin:0}
+
+@media (max-width:980px){.net ul.two{row-gap:0}}
 </style>
 </head>
 <body class="is-inner">
@@ -1419,7 +1436,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-legal prose-blk"><h2 class="blk-title">Terms of website use</h2><ol class="legal-list"><li><h3>1. Publisher and scope</h3><p>Identifies descote s.a.s. as publisher of the website and states who these terms apply to. Company details are given in our Legal notices.</p><p class="links"><a class="more" href="legal-notices.html">Legal notices<span aria-hidden="true"> →</span></a></p></li><li><h3>2. Access to the website</h3><p>Availability of the website, maintenance, and our right to change, suspend or close it.</p></li><li><h3>3. Intellectual property</h3><p>Protection of texts, photographs, drawings, videos, logos and descote trademarks, and the conditions for any reuse.</p></li><li><h3>4. Technical information</h3><p>States that product information on this website is general and not contractual: each descote valve is defined for a specific application, and only descote's written proposal is binding.</p></li><li><h3>5. Documents and literature</h3><p>Conditions for accessing and using brochures, manuals and other documents, including those available on request.</p><p class="links"><a class="more" href="literature.html">Literature<span aria-hidden="true"> →</span></a></p></li><li><h3>6. Inquiries and quotations</h3><p>States that sending a form does not place an order, and which terms govern descote offers and sales.</p></li><li><h3>7. Liability</h3><p>Limits of liability for the use of the website and its content.</p></li><li><h3>8. Links</h3><p>Links from this website to third-party websites, and links to this website.</p></li><li><h3>9. Personal data and cookies</h3><p>How we handle personal data and cookies: see our Privacy Policy and Cookie Policy.</p><p class="links"><a class="more" href="privacy-policy.html">Privacy Policy<span aria-hidden="true"> →</span></a></p></li><li><h3>10. Changes to these terms</h3><p>How and when these terms may be updated, and the date of the current version.</p></li><li><h3>11. Applicable law and jurisdiction</h3><p>Governing law and competent courts.</p></li><li><h3>12. Contact</h3><p>descote s.a.s., 9 Avenue Jean Jaurès, 69320 Feyzin – France. info@descote.com</p></li></ol></div>
+<div class="blk blk-legal prose-blk"><h2 class="blk-title">Terms of website use</h2><ol class="legal-list"><li><h3>1. Publisher and scope</h3><p>Identifies descote s.a.s. as publisher of the website and states who these terms apply to. Company details are given in our Legal notices.</p><p class="links"><a class="more" href="legal-notices.html">Legal notices<span aria-hidden="true">&nbsp;→</span></a></p></li><li><h3>2. Access to the website</h3><p>Availability of the website, maintenance, and our right to change, suspend or close it.</p></li><li><h3>3. Intellectual property</h3><p>Protection of texts, photographs, drawings, videos, logos and descote trademarks, and the conditions for any reuse.</p></li><li><h3>4. Technical information</h3><p>States that product information on this website is general and not contractual: each descote valve is defined for a specific application, and only descote's written proposal is binding.</p></li><li><h3>5. Documents and literature</h3><p>Conditions for accessing and using brochures, manuals and other documents, including those available on request.</p><p class="links"><a class="more" href="literature.html">Literature<span aria-hidden="true">&nbsp;→</span></a></p></li><li><h3>6. Inquiries and quotations</h3><p>States that sending a form does not place an order, and which terms govern descote offers and sales.</p></li><li><h3>7. Liability</h3><p>Limits of liability for the use of the website and its content.</p></li><li><h3>8. Links</h3><p>Links from this website to third-party websites, and links to this website.</p></li><li><h3>9. Personal data and cookies</h3><p>How we handle personal data and cookies: see our Privacy Policy and Cookie Policy.</p><p class="links"><a class="more" href="privacy-policy.html">Privacy Policy<span aria-hidden="true">&nbsp;→</span></a></p></li><li><h3>10. Changes to these terms</h3><p>How and when these terms may be updated, and the date of the current version.</p></li><li><h3>11. Applicable law and jurisdiction</h3><p>Governing law and competent courts.</p></li><li><h3>12. Contact</h3><p>descote s.a.s., 9 Avenue Jean Jaurès, 69320 Feyzin – France. info@descote.com</p></li></ol></div>
       </div>
     </div>
   </section>
@@ -1451,7 +1468,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
       <div class="inner">
         <div class="foot-top">
           <div>
-            <img src="assets/logo-new-white.png" alt="descote">
+            <img class="foot-logo" src="assets/logo-baseline-white.svg" alt="descote, Valve Solutions for Hazardous Applications" width="983" height="263">
             <address>9 Av. Jean Jaurès, 69320 Feyzin</address>
           </div>
           <nav class="foot-nav" aria-label="Resources">
@@ -1472,7 +1489,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
           </div>
         </div>
         <div class="foot-bottom">
-          <span>© 2026 Descote s.a.s.</span>
+          <span>© 2026 descote s.a.s.</span>
           <ul>
             <li><a href="legal-notices.html">Legal notices</a></li>
             <li><a href="privacy-policy.html">Privacy Policy</a></li>
@@ -1579,7 +1596,10 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
 
   // --- Formulaires de maquette : pas d'envoi, juste un accusé ---
   document.querySelectorAll('form.form').forEach(function(f){
-    f.addEventListener('submit',function(e){e.preventDefault();f.classList.add('is-sent');f.querySelector('.sent').scrollIntoView({block:'nearest'});});
+    // 08/12/2026 : plus de « merci » sur un formulaire vide : champs obligatoires et case d'accord vérifiés d'abord
+    f.addEventListener('submit',function(e){e.preventDefault();
+      if(!f.checkValidity()){ f.classList.remove('is-sent'); f.reportValidity(); return; }
+      f.classList.add('is-sent');f.querySelector('.sent').scrollIntoView({block:'nearest'});});
   });
 
   // --- Carte Globally : filtres ---
@@ -1687,6 +1707,14 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
   });
 
   // --- Documentation : « Request » ajoute le document au formulaire de demande ---
+  // 08/12/2026 : arrivée depuis un bouton Request d'une autre page (literature.html?doc=…) : le document est déjà ajouté
+  (function(){
+    var f=document.getElementById('request-documents'), doc=null;
+    try{ doc=new URLSearchParams(location.search).get('doc'); }catch(e){}
+    if(!f||!doc) return;
+    var ta=f.querySelector('textarea'); if(ta&&ta.value.indexOf(doc)<0) ta.value=(ta.value?ta.value+'\n':'')+doc;
+    document.querySelectorAll('[data-request]').forEach(function(b){ if(b.dataset.request===doc) b.textContent='Added'; });
+  })();
   document.querySelectorAll('[data-request]').forEach(function(b){
     b.addEventListener('click',function(){
       var f=document.getElementById('request-documents'); if(!f) return;

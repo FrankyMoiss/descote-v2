@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Storage tank valves for liquefied toxic gases | Descote V2</title>
+<title>Storage tank valves for liquefied toxic gases | descote V2</title>
 <meta name="description" content="Dual Tek top and bottom tank valves, Models 2200 and 2300: a bellows sealed angle valve with an internal safety check valve, for anhydrous HF, chlorine, ammonia and other liquefied gases.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="assets/favicon-descote.png">
@@ -487,6 +487,8 @@ h2.sec{font-size:clamp(24px,2.5vw,34px);font-weight:400;line-height:1.12;letter-
 .prose p{font-size:18.5px;line-height:1.65;color:var(--body);margin-bottom:14px;white-space:pre-line}
 .prose ul{padding-left:20px;color:var(--body);line-height:1.6;margin-bottom:14px}
 .prose li{margin-bottom:6px}
+.legal-blk ul li{font-size:17.5px;line-height:1.6}
+.prose.legal-blk h2.blk-title{font-size:max(28px,min(2.9vw,42px));font-weight:400;line-height:1.12;letter-spacing:-.015em;margin:0 0 26px;max-width:24ch}   
 .prose a{color:var(--red-deep)}
 .prose table{border-collapse:collapse;font-size:17px;margin:12px 0 20px;width:100%}
 @media (max-width:560px){.prose table{display:block;overflow-x:auto;font-size:16px}.prose th,.prose td{padding:8px}}
@@ -695,6 +697,7 @@ a.more:hover{border-bottom-color:currentColor}
 .car-ctrl button{width:42px;height:42px;border:1px solid var(--line);border-radius:3px;background:#fff;font-size:20px;color:var(--ink);transition:border-color .2s,color .2s}
 .car-ctrl button:hover:not(:disabled){border-color:var(--red);color:var(--red-deep)}
 .car-ctrl button:disabled{opacity:.35;cursor:default}
+.carousel.static .car-ctrl{display:none}   
 .track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 16px) / 2.15);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;
   scroll-behavior:smooth;padding-bottom:10px;scrollbar-width:thin;overscroll-behavior-x:contain}
 .track > *{scroll-snap-align:start}
@@ -886,6 +889,13 @@ svg.tile .l{font-size:8.5px;text-anchor:middle;letter-spacing:.04em}
 
 
 .jform{display:block}
+.brand{text-transform:none}
+html body .crumbs span.brand{margin:0;color:inherit;display:inline}
+html body .page-head.ph h1.h1-slogan{display:block;max-width:none;text-shadow:none}
+html body .page-head.ph h1.h1-slogan::before{content:none}
+.h1-slogan img{display:block;width:clamp(330px,36vw,520px);height:auto;max-width:100%;filter:drop-shadow(0 1px 14px rgba(0,0,0,.35))}
+.foot-top img.foot-logo{width:260px;height:auto}      
+.filter-items > [hidden]{display:none !important}   
 .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 24px}
 .fgroup{border:0;padding:0;margin:0 0 34px}
 .fgroup legend{font-size:20px;font-weight:500;color:var(--ink);margin-bottom:16px;padding:0}
@@ -1323,6 +1333,13 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
 html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th) :is(.chips a,.tags a,.variants li:has(a),.g-tag){background:rgba(35,31,32,.07);color:#4B4A48}
 html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th) .variants li a{color:#4B4A48}
 html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head-fig,.fig,.fam,.card-fig,.cert,.case,.hook,.lcard,.skills li,.ind-tile,.blk .blk-note,.g-item,.fc-fig,.ptile,.lgrid.compact,table.range,.cf-front,.cf-back,.doc-card,.callout-red,.prose th) .btn:not(.light):not(.ghost):not(.solid){background:transparent;border-color:var(--red);color:var(--red-deep)}
+
+
+@media (min-width:981px){body.is-inner .map-wrap{width:100%;margin:0 0 8px}}
+
+.net h2 .dot{align-self:center;height:10px;max-height:10px;padding:0 !important;margin:0}
+
+@media (max-width:980px){.net ul.two{row-gap:0}}
 </style>
 </head>
 <body class="is-inner">
@@ -1427,7 +1444,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-literature"><h2 class="blk-title">Related literature</h2><ul class="docs"><li class="doc"><div class="doc-main"><h3>Storage tank valves, Models 2200 &amp; 2300</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html#request-documents">Request</a></div></li></ul><p class="links"><a class="more" href="literature.html">All literature<span aria-hidden="true"> →</span></a></p></div>
+<div class="blk blk-literature"><h2 class="blk-title">Related literature</h2><ul class="docs"><li class="doc"><div class="doc-main"><h3>Storage tank valves, Models 2200 &amp; 2300</h3><p class="doc-meta"></p></div><div class="doc-side"><a class="btn small" href="literature.html?doc=Storage%20tank%20valves%2C%20Models%202200%20%26%202300#request-documents">Request</a></div></li></ul><p class="links"><a class="more" href="literature.html">All literature<span aria-hidden="true">&nbsp;→</span></a></p></div>
       </div>
     </div>
   </section>
@@ -1435,7 +1452,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-certifications"><h2 class="blk-title">Certifications &amp; approvals</h2><div class="cflip-grid"><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-sil3.png" alt="SIL 3 capable" loading="lazy"></div><div class="cf-back"><h3>SIL 3 capable</h3><p>Models 2200 and 2300 are SIL 3 capable according to IEC 61508:2010, certified by exida as components.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-fugitive.png" alt="EN ISO 15848-1" loading="lazy"></div><div class="cf-back"><h3>EN ISO 15848-1</h3><p>Models 2200 and 2300 type-tested to EN ISO 15848-1 (fugitive emissions, class AH-CO3) and VDI 2440 (TA-Luft).</p></div></div></article></div><p class="links"><a class="more" href="quality-certification.html">All certifications &amp; approvals<span aria-hidden="true"> →</span></a></p></div>
+<div class="blk blk-certifications"><h2 class="blk-title">Certifications &amp; approvals</h2><div class="cflip-grid"><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-sil3.png" alt="SIL 3 capable" loading="lazy"></div><div class="cf-back"><h3>SIL 3 capable</h3><p>Models 2200 and 2300 are SIL 3 capable according to IEC 61508:2010, certified by exida as components.</p></div></div></article><article class="cflip" tabindex="0"><div class="cf-in"><div class="cf-front"><img class="cert-logo" src="assets/cert-fugitive.png" alt="EN ISO 15848-1" loading="lazy"></div><div class="cf-back"><h3>EN ISO 15848-1</h3><p>Models 2200 and 2300 type-tested to EN ISO 15848-1 (fugitive emissions, class AH-CO3) and VDI 2440 (TA-Luft).</p></div></div></article></div><p class="links"><a class="more" href="quality-certification.html">All certifications &amp; approvals<span aria-hidden="true">&nbsp;→</span></a></p></div>
       </div>
     </div>
   </section>
@@ -1443,7 +1460,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
     <div class="wrap">
       <div class="grid-lines" aria-hidden="true"></div>
       <div class="inner">
-<div class="blk blk-cases"><h2 class="blk-title">Proven in the field</h2><div class="case-grid"><article class="case"><figure class="card-fig photo case-fig" tabindex="0"><img src="assets/cs-chlorine-storage-400.jpg" alt="descote valves in the stores, crated for shipment." loading="lazy" width="1800" height="910"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">17</text><text class="s" x="36" y="44" font-size="30">Cl</text><text class="l" x="36" y="62">Chlorine</text></svg><figcaption>descote valves in the stores, crated for shipment.</figcaption></figure><div class="case-body"><p class="meta">Europe · Liquid and gaseous chlorine</p><h3>400 valves for a new chlorine storage unit</h3></div></article><article class="case"><figure class="card-fig photo case-fig" tabindex="0"><img src="assets/cs-ahf-tank-outlet.jpg" alt="Top-mounted valves on a storage tank, painted descote yellow." loading="lazy" width="362" height="272"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">9</text><text class="s" x="36" y="44" font-size="30">F</text><text class="l" x="36" y="62">Fluorine</text></svg><figcaption>Top-mounted valves on a storage tank, painted descote yellow.</figcaption></figure><div class="case-body"><p class="meta">North America · Anhydrous HF</p><h3>Anhydrous HF tank outlet</h3></div></article></div><p class="links"><a class="more" href="case-studies.html">All case studies<span aria-hidden="true"> →</span></a></p></div>
+<div class="blk blk-cases"><h2 class="blk-title">Proven in the field</h2><div class="case-grid"><article class="case"><figure class="card-fig photo case-fig" tabindex="0"><img src="assets/cs-chlorine-storage-400.jpg" alt="descote valves in the stores, crated for shipment." loading="lazy" width="1800" height="910"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">17</text><text class="s" x="36" y="44" font-size="30">Cl</text><text class="l" x="36" y="62">Chlorine</text></svg><figcaption>descote valves in the stores, crated for shipment.</figcaption></figure><div class="case-body"><p class="meta">Europe · Liquid and gaseous chlorine</p><h3>400 valves for a new chlorine storage unit</h3></div></article><article class="case"><figure class="card-fig photo case-fig" tabindex="0"><img src="assets/cs-ahf-tank-outlet.jpg" alt="Top-mounted valves on a storage tank, painted descote yellow." loading="lazy" width="362" height="272"><svg class="tile" viewBox="0 0 72 72" aria-hidden="true"><rect x=".75" y=".75" width="70.5" height="70.5" rx="4"/><text class="n" x="8" y="16">9</text><text class="s" x="36" y="44" font-size="30">F</text><text class="l" x="36" y="62">Fluorine</text></svg><figcaption>Top-mounted valves on a storage tank, painted descote yellow.</figcaption></figure><div class="case-body"><p class="meta">North America · Anhydrous HF</p><h3>Anhydrous HF tank outlet</h3></div></article></div><p class="links"><a class="more" href="case-studies.html">All case studies<span aria-hidden="true">&nbsp;→</span></a></p></div>
       </div>
     </div>
   </section>
@@ -1475,7 +1492,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
       <div class="inner">
         <div class="foot-top">
           <div>
-            <img src="assets/logo-new-white.png" alt="descote">
+            <img class="foot-logo" src="assets/logo-baseline-white.svg" alt="descote, Valve Solutions for Hazardous Applications" width="983" height="263">
             <address>9 Av. Jean Jaurès, 69320 Feyzin</address>
           </div>
           <nav class="foot-nav" aria-label="Resources">
@@ -1496,7 +1513,7 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
           </div>
         </div>
         <div class="foot-bottom">
-          <span>© 2026 Descote s.a.s.</span>
+          <span>© 2026 descote s.a.s.</span>
           <ul>
             <li><a href="legal-notices.html">Legal notices</a></li>
             <li><a href="privacy-policy.html">Privacy Policy</a></li>
@@ -1603,7 +1620,10 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
 
   // --- Formulaires de maquette : pas d'envoi, juste un accusé ---
   document.querySelectorAll('form.form').forEach(function(f){
-    f.addEventListener('submit',function(e){e.preventDefault();f.classList.add('is-sent');f.querySelector('.sent').scrollIntoView({block:'nearest'});});
+    // 08/12/2026 : plus de « merci » sur un formulaire vide : champs obligatoires et case d'accord vérifiés d'abord
+    f.addEventListener('submit',function(e){e.preventDefault();
+      if(!f.checkValidity()){ f.classList.remove('is-sent'); f.reportValidity(); return; }
+      f.classList.add('is-sent');f.querySelector('.sent').scrollIntoView({block:'nearest'});});
   });
 
   // --- Carte Globally : filtres ---
@@ -1711,6 +1731,14 @@ html[data-mode="nuit"] body.is-inner :is(.offer,.card,.cross-card,.after a,.head
   });
 
   // --- Documentation : « Request » ajoute le document au formulaire de demande ---
+  // 08/12/2026 : arrivée depuis un bouton Request d'une autre page (literature.html?doc=…) : le document est déjà ajouté
+  (function(){
+    var f=document.getElementById('request-documents'), doc=null;
+    try{ doc=new URLSearchParams(location.search).get('doc'); }catch(e){}
+    if(!f||!doc) return;
+    var ta=f.querySelector('textarea'); if(ta&&ta.value.indexOf(doc)<0) ta.value=(ta.value?ta.value+'\n':'')+doc;
+    document.querySelectorAll('[data-request]').forEach(function(b){ if(b.dataset.request===doc) b.textContent='Added'; });
+  })();
   document.querySelectorAll('[data-request]').forEach(function(b){
     b.addEventListener('click',function(){
       var f=document.getElementById('request-documents'); if(!f) return;
